@@ -153,3 +153,10 @@ optional. See [package architecture](docs/PACKAGE_ARCHITECTURE.md) and the
 [Debian OCI build contract](containers/debian/README.md). The OCI definition
 consumes locally built distribution-compatible `.deb` files; an actual image
 build and runtime acceptance remain required.
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
